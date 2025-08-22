@@ -1,0 +1,5 @@
+D:/qml/DesktopApp/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appDesktopApp_autogen/include/../EWIEGA46WW/moc_MyHandler.cpp.json
+D:/qml/DesktopApp/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appDesktopApp_autogen/include/../EWIEGA46WW/moc_Notifier.cpp.json
+D:/qml/DesktopApp/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appDesktopApp_autogen/include/../EWIEGA46WW/moc_backend.cpp.json
+D:/qml/DesktopApp/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appDesktopApp_autogen/include/../EWIEGA46WW/moc_quotemanager.cpp.json
+D:/qml/DesktopApp/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appDesktopApp_autogen/include/../EWIEGA46WW/moc_shapechanger.cpp.json

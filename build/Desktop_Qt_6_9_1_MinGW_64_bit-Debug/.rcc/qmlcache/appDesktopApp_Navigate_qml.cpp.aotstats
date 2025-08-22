@@ -1,0 +1,20 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": false,
+                        "column": 23,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find property \"fill\".",
+                        "functionName": "fill",
+                        "line": 12
+                    }
+                ],
+                "filePath": "D:/qml/DesktopApp/Navigate.qml"
+            }
+        ],
+        "moduleId": "DesktopApp(appDesktopApp)"
+    }
+]

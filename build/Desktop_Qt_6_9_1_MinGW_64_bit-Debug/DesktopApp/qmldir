@@ -1,0 +1,25 @@
+module DesktopApp
+typeinfo appDesktopApp.qmltypes
+prefer :/qt/qml/DesktopApp/
+Old 1.0 Old.qml
+MyRectangle 1.0 MyRectangle.qml
+CPPBackend 1.0 CPPBackend.qml
+Buttons 1.0 Buttons.qml
+Glossy 1.0 Glossy.qml
+Anchors 1.0 Anchors.qml
+Relative 1.0 Relative.qml
+MyHandler 1.0 MyHandler.qml
+Signal 1.0 Signal.qml
+SlotSignal 1.0 SlotSignal.qml
+TextInput 1.0 TextInput.qml
+Images 1.0 Images.qml
+DynamicShape 1.0 DynamicShape.qml
+ShapeChange 1.0 ShapeChange.qml
+Quote 1.0 Quote.qml
+Glossy2 1.0 Glossy2.qml
+AppStyle 1.0 AppStyle.qml
+ReferredResource 1.0 ReferredResource.qml
+HomePage 1.0 HomePage.qml
+SecondPage 1.0 SecondPage.qml
+Navigate 1.0 Navigate.qml
+

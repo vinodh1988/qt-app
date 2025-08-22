@@ -1,0 +1,36 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": false,
+                        "column": 21,
+                        "durationMicroseconds": 265,
+                        "errorMessage": "Cannot access value for name message",
+                        "functionName": "onCustomSignal",
+                        "line": 33
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 27,
+                        "durationMicroseconds": 271,
+                        "errorMessage": "",
+                        "functionName": "centerIn",
+                        "line": 14
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 24,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find signal \"clicked\".",
+                        "functionName": "onClicked",
+                        "line": 19
+                    }
+                ],
+                "filePath": "D:/qml/DesktopApp/signal.qml"
+            }
+        ],
+        "moduleId": "DesktopApp(appDesktopApp)"
+    }
+]

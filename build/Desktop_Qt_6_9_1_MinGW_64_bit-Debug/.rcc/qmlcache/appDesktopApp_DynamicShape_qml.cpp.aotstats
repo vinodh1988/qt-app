@@ -1,0 +1,52 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": false,
+                        "column": 22,
+                        "durationMicroseconds": 603,
+                        "errorMessage": "Cannot access value for name shapeIndex",
+                        "functionName": "onTriggered",
+                        "line": 17
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 26,
+                        "durationMicroseconds": 353,
+                        "errorMessage": "",
+                        "functionName": "sourceComponent",
+                        "line": 29
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 27,
+                        "durationMicroseconds": 145,
+                        "errorMessage": "",
+                        "functionName": "centerIn",
+                        "line": 28
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 21,
+                        "durationMicroseconds": 536,
+                        "errorMessage": "",
+                        "functionName": "radius",
+                        "line": 52
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 22,
+                        "durationMicroseconds": 4887,
+                        "errorMessage": "Cannot generate efficient code for call to untyped JavaScript function",
+                        "functionName": "onPaint",
+                        "line": 64
+                    }
+                ],
+                "filePath": "D:/qml/DesktopApp/DynamicShape.qml"
+            }
+        ],
+        "moduleId": "DesktopApp(appDesktopApp)"
+    }
+]

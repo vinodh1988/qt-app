@@ -1,0 +1,20 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": true,
+                        "column": 27,
+                        "durationMicroseconds": 329,
+                        "errorMessage": "",
+                        "functionName": "centerIn",
+                        "line": 9
+                    }
+                ],
+                "filePath": "D:/qml/DesktopApp/MyRectangle.qml"
+            }
+        ],
+        "moduleId": "DesktopApp(appDesktopApp)"
+    }
+]

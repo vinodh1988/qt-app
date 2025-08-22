@@ -1,0 +1,26 @@
+{
+    "classes": [
+        {
+            "className": "MyHandler",
+            "lineNumber": 7,
+            "object": true,
+            "qualifiedClassName": "MyHandler",
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "name": "handleButtonClicked",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "MyHandler.h",
+    "outputRevision": 69
+}

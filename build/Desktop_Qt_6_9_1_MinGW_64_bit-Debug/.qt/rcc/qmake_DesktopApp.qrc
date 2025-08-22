@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/DesktopApp">
+    <file alias="qmldir">D:/qml/DesktopApp/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/DesktopApp/qmldir</file>
+  </qresource>
+</RCC>
+

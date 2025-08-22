@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-1047160d90bee3aa3f53.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "DesktopApp",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-7d0a86f747f4128b7465.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-92b7c726336a3cb1fe2f.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-7f68beaf2934568a19d9.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-297972d7c09bcf6491cd.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-4a2abeefa63e7d97f2dc.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDesktopApp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDesktopApp-Debug-709f8c981610396ec1ad.json",
+					"name" : "appDesktopApp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDesktopApp_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDesktopApp_autogen-Debug-a21f426bbd5e65ad3777.json",
+					"name" : "appDesktopApp_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDesktopApp_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDesktopApp_autogen_timestamp_deps-Debug-8fbd43df658dff027598.json",
+					"name" : "appDesktopApp_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDesktopApp_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDesktopApp_copy_qml-Debug-4e49ab3ecc429d9de635.json",
+					"name" : "appDesktopApp_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDesktopApp_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDesktopApp_copy_res-Debug-32cf189306f169f091f8.json",
+					"name" : "appDesktopApp_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDesktopApp_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDesktopApp_qmlimportscan-Debug-26b5c5b6a4d1c7639784.json",
+					"name" : "appDesktopApp_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDesktopApp_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDesktopApp_qmllint-Debug-c152790f0e408f5df406.json",
+					"name" : "appDesktopApp_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDesktopApp_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDesktopApp_qmllint_json-Debug-d3823c273f92a996bbac.json",
+					"name" : "appDesktopApp_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDesktopApp_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDesktopApp_qmllint_module-Debug-64e62b3fd2354fc46ba6.json",
+					"name" : "appDesktopApp_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDesktopApp_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDesktopApp_qmltyperegistration-Debug-965e3c1621f5701ddb99.json",
+					"name" : "appDesktopApp_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appDesktopApp_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appDesktopApp_aotstats_target-Debug-10cc9db48f25a075ef31.json",
+					"name" : "module_appDesktopApp_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/qml/DesktopApp/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+		"source" : "D:/qml/DesktopApp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

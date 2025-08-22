@@ -1,0 +1,28 @@
+<RCC>
+  <qresource prefix="/qt/qml/DesktopApp/">
+    <file alias="Old.qml">D:/qml/DesktopApp/Old.qml</file>
+    <file alias="function.js">D:/qml/DesktopApp/function.js</file>
+    <file alias="MyRectangle.qml">D:/qml/DesktopApp/MyRectangle.qml</file>
+    <file alias="callables.js">D:/qml/DesktopApp/callables.js</file>
+    <file alias="CPPBackend.qml">D:/qml/DesktopApp/CPPBackend.qml</file>
+    <file alias="Buttons.qml">D:/qml/DesktopApp/Buttons.qml</file>
+    <file alias="Glossy.qml">D:/qml/DesktopApp/Glossy.qml</file>
+    <file alias="Anchors.qml">D:/qml/DesktopApp/Anchors.qml</file>
+    <file alias="Relative.qml">D:/qml/DesktopApp/Relative.qml</file>
+    <file alias="MyHandler.qml">D:/qml/DesktopApp/MyHandler.qml</file>
+    <file alias="Signal.qml">D:/qml/DesktopApp/Signal.qml</file>
+    <file alias="SlotSignal.qml">D:/qml/DesktopApp/SlotSignal.qml</file>
+    <file alias="TextInput.qml">D:/qml/DesktopApp/TextInput.qml</file>
+    <file alias="Images.qml">D:/qml/DesktopApp/Images.qml</file>
+    <file alias="DynamicShape.qml">D:/qml/DesktopApp/DynamicShape.qml</file>
+    <file alias="ShapeChange.qml">D:/qml/DesktopApp/ShapeChange.qml</file>
+    <file alias="Quote.qml">D:/qml/DesktopApp/Quote.qml</file>
+    <file alias="Glossy2.qml">D:/qml/DesktopApp/Glossy2.qml</file>
+    <file alias="AppStyle.qml">D:/qml/DesktopApp/AppStyle.qml</file>
+    <file alias="ReferredResource.qml">D:/qml/DesktopApp/ReferredResource.qml</file>
+    <file alias="HomePage.qml">D:/qml/DesktopApp/HomePage.qml</file>
+    <file alias="SecondPage.qml">D:/qml/DesktopApp/SecondPage.qml</file>
+    <file alias="Navigate.qml">D:/qml/DesktopApp/Navigate.qml</file>
+  </qresource>
+</RCC>
+

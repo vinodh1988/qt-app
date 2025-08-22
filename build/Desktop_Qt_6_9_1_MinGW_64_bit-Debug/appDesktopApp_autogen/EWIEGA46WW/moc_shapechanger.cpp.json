@@ -1,0 +1,40 @@
+{
+    "classes": [
+        {
+            "className": "ShapeChanger",
+            "lineNumber": 7,
+            "object": true,
+            "qualifiedClassName": "ShapeChanger",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "newShape",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "name": "shapeChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 1,
+                    "name": "updateShape",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "shapechanger.h",
+    "outputRevision": 69
+}

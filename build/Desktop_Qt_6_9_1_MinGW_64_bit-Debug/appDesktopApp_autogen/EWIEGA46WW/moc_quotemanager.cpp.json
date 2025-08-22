@@ -1,0 +1,56 @@
+{
+    "classes": [
+        {
+            "className": "QuoteManager",
+            "lineNumber": 9,
+            "object": true,
+            "qualifiedClassName": "QuoteManager",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "content",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "author",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "name": "newQuote",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 1,
+                    "name": "fetchQuote",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "reply",
+                            "type": "QNetworkReply*"
+                        }
+                    ],
+                    "index": 2,
+                    "name": "onReplyFinished",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "quotemanager.h",
+    "outputRevision": 69
+}

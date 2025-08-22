@@ -1,0 +1,20 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": false,
+                        "column": 28,
+                        "durationMicroseconds": 193,
+                        "errorMessage": "Cannot access value for name primaryColor",
+                        "functionName": "bg",
+                        "line": 22
+                    }
+                ],
+                "filePath": "D:/qml/DesktopApp/AppStyle.qml"
+            }
+        ],
+        "moduleId": "DesktopApp(appDesktopApp)"
+    }
+]

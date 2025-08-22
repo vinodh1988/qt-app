@@ -1,0 +1,190 @@
+[
+    {
+        "classes": [
+            {
+                "className": "MyHandler",
+                "lineNumber": 7,
+                "object": true,
+                "qualifiedClassName": "MyHandler",
+                "slots": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "name": "handleButtonClicked",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "MyHandler.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "Notifier",
+                "lineNumber": 5,
+                "object": true,
+                "qualifiedClassName": "Notifier",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "message",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 0,
+                        "name": "messageChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "private",
+                        "index": 1,
+                        "name": "sendMessage",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "Notifier.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "Backend",
+                "lineNumber": 9,
+                "methods": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "name": "randomMessage",
+                        "returnType": "QString"
+                    }
+                ],
+                "object": true,
+                "qualifiedClassName": "Backend",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "backend.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QuoteManager",
+                "lineNumber": 9,
+                "object": true,
+                "qualifiedClassName": "QuoteManager",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "content",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "author",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 0,
+                        "name": "newQuote",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "name": "fetchQuote",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "reply",
+                                "type": "QNetworkReply*"
+                            }
+                        ],
+                        "index": 2,
+                        "name": "onReplyFinished",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "quotemanager.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "ShapeChanger",
+                "lineNumber": 7,
+                "object": true,
+                "qualifiedClassName": "ShapeChanger",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "newShape",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 0,
+                        "name": "shapeChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "private",
+                        "index": 1,
+                        "name": "updateShape",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "shapechanger.h",
+        "outputRevision": 69
+    }
+]
